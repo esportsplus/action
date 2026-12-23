@@ -1,3 +1,11 @@
 {
-    "extends": "@esportsplus/typescript/tsconfig.package.json"
+    "extends": "@esportsplus/typescript/tsconfig.package.json",
+    "tsc-guard": {
+        "deadcode": {
+            "ignore": [
+                "src/types.ts#ResponseFail",
+                "src/types.ts#ResponseOk"
+            ]
+        }
+    }
 }
